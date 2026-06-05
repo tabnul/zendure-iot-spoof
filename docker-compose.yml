@@ -1,0 +1,6 @@
+services:
+  zendure-sniff:
+    build: .
+    ports:
+      - "8883:8883"
+    restart: unless-stopped
